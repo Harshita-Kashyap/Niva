@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="niva_canvas">#1D1925</color>
+    <color name="niva_ink">#F1EDF5</color>
+    <color name="niva_ink_soft">#A59DB0</color>
+    <color name="niva_primary">#B79AE0</color>
+    <color name="niva_on_primary">#1B1226</color>
+    <color name="niva_track">#342D40</color>
+</resources>

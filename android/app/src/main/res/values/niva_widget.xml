@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="niva_widget_description">Today\'s progress and your next routine</string>
+    <color name="niva_canvas">#F8F5F2</color>
+    <color name="niva_ink">#1F1B24</color>
+    <color name="niva_ink_soft">#6B6474</color>
+    <color name="niva_primary">#5B3E7A</color>
+    <color name="niva_on_primary">#FFFFFF</color>
+    <color name="niva_track">#E6DFE8</color>
+</resources>
